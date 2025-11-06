@@ -1,0 +1,4 @@
+__pycache__/
+*.pys
+.env
+appointments.json
